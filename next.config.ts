@@ -4,8 +4,6 @@ import type { NextConfig } from "next";
 const PLAYGROUND_ORIGIN = "https://miden-playground-web.walnuthq.workers.dev";
 
 const nextConfig: NextConfig = {
-  // Nothing here uses next/image, so don't expose the image optimizer.
-  images: { unoptimized: true },
   rewrites: async () => ({
     // `beforeFiles` runs ahead of this app's own routes and files, so every
     // path goes to the Worker.
