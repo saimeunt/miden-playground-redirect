@@ -7,6 +7,10 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/",
+      "destination": "https://miden-playground-web.walnuthq.workers.dev/"
+    },
+    {
       "source": "/:path*",
       "destination": "https://miden-playground-web.walnuthq.workers.dev/:path*"
     }

@@ -3,11 +3,11 @@
 Reverse proxy that serves the Miden Playground at
 [playground.miden.xyz](https://playground.miden.xyz).
 
-There is no app and no build here. A single rewrite in
-[`vercel.json`](vercel.json) makes Vercel forward every path to the Cloudflare
+There is no app and no build here. The rewrites in
+[`vercel.json`](vercel.json) make Vercel forward every path to the Cloudflare
 Worker that hosts the web app, and the browser's URL stays the same.
 
-To point the domain at another Worker, change `destination` in `vercel.json`.
+To point the domain at another Worker, change both `destination`s in `vercel.json`.
 Check that the new Worker serves the app first: merging to `main` deploys to
 production.
 
