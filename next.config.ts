@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     beforeFiles: [
       {
         source: "/:path*",
-        destination: `https://miden-playground.walnuthq.workers.dev/:path*`,
+        destination: `https://miden-playground-web.walnuthq.workers.dev/:path*`,
       },
     ],
   }),
